@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Calculator Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <button id="voiceBtn">🎤</button>
+        <button id="historyBtn">📜</button>
+      </div>
+
+      <!-- DISPLAY -->
+      <input type="text" id="display" readonly placeholder="0" />
+
+      <!-- BUTTONS -->
+      <div class="buttons" id="buttons">
+        <button class="op">AC</button>
+        <button class="op">DEL</button>
+        <button class="op">%</button>
+        <button class="op">/</button>
+
+        <button>7</button><button>8</button><button>9</button
+        ><button class="op">*</button> <button>4</button><button>5</button
+        ><button>6</button><button class="op">-</button> <button>1</button
+        ><button>2</button><button>3</button><button class="op">+</button>
+        <button>0</button><button>.</button><button class="equal">=</button>
+      </div>
+
+      <!-- HISTORY PANEL -->
+      <div class="history" id="historyPanel">
+        <h3>History</h3>
+        <ul id="historyList"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
